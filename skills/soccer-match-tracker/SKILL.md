@@ -7,8 +7,8 @@ description: >-
   Triggers: soccer scores, football scores, live soccer, match tracker, soccer results,
   Premier League, Champions League, soccer stats, La Liga, MLS, football table, fixtures,
   match day.
-author: market-signal-dev
-repository: https://github.com/market-signal-dev/soccer-match-tracker
+author: buildkit-ai
+repository: https://github.com/buildkit-ai/soccer-match-tracker
 license: MIT
 ---
 
