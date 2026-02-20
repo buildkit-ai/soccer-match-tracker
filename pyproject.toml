@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "shipp-soccer"
+name = "soccer-match-tracker"
 version = "0.1.0"
 description = "Live soccer match tracking for Premier League, La Liga, Champions League, and MLS"
 readme = "README.md"
@@ -21,4 +21,4 @@ Homepage = "https://github.com/buildkit-ai/soccer-match-tracker"
 Repository = "https://github.com/buildkit-ai/soccer-match-tracker"
 
 [tool.hatch.build.targets.wheel]
-packages = ["shipp_soccer"]
+packages = ["soccer_match_tracker"]
