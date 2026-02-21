@@ -46,8 +46,6 @@ For live match scores and events:
 export SHIPP_API_KEY="your-api-key-here"
 ```
 
-Get one at [platform.shipp.ai](https://platform.shipp.ai).
-
 ### 2. Football-Data.org API Key (Required)
 
 For standings, fixtures, and team data:
@@ -216,7 +214,3 @@ responses to stay within the free tier. Standings and fixtures are cached for
 ## License
 
 MIT
-
----
-
-<sub>Powered by [Shipp.ai](https://shipp.ai) real-time data</sub>
